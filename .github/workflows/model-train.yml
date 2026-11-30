@@ -40,5 +40,5 @@ jobs:
     - name: Upload Training Model
       uses: actions/upload-artifact@v4
       with:
-       name: training-ml-model
-       path: best_model.joblib
+        name: trained-ml-model
+        path: best_model.joblib
