@@ -5,9 +5,7 @@ import pandas as pd
 import pytest
 from sklearn.datasets import load_breast_cancer
 from predict import make_prediction
-
 MODEL_PATH = "best_model.joblib"
-
 #FIXTURE 1: Load the trained model
 @pytest.fixture
 def model():
