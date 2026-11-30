@@ -62,6 +62,11 @@ param_grids = {
     "model__max_depth": [None, 3, 5, 10],
     "model__min_samples_split": [2, 5, 20]
   },
+  "Random Forest": {
+    "model__n_estimations":[100, 200],
+    "model__max_depth":[None, 5, 10],
+    "model__min_sample_spplit":[2, 5]
+  },
   "SVM": {
     "model__C": [0.1, 1, 10],
     "model__kernel": ["linear", "rbf"],
