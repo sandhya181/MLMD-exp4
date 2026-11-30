@@ -19,9 +19,9 @@ jobs:
        echo "Files in repository root:"
        ls -la
        echo "Searching for test_model.py:"
-       find .-name "test_model.py"
+       find . -name "test_model.py"
     - name: Check Repository Code
-      uses: action/checkout@v4
+      uses: actions/checkout@v4
 
     - name: Set up Python
       uses: actions/setup-python@v5
