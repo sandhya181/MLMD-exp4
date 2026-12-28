@@ -125,3 +125,12 @@ reduced_df = pd.DataFrame(
 
 print("\nTransformed Dataset:")
 print(reduced_df.head())
+# -----------------------------------------
+# STEP 8: SAVE THE OUTPUT
+# -----------------------------------------
+
+reduced_df.to_csv("pca_output.csv", index=False)
+
+print("\nTransformed dataset saved as pca_output.csv")
+
+print("\nPROGRAM EXECUTED SUCCESSFULLY!")
